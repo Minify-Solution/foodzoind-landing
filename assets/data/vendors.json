@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:04:07.872Z",
+  "generatedAt": "2026-12-06T10:45:46.799Z",
   "cities": [
     {
       "id": "6867f008b4c7e0271a77796e",
@@ -49,6 +49,20 @@
           "url": "https://foodzoid.in/v/rath-rohit-mishthan-bhandar"
         },
         {
+          "name": "Pratha FastFood",
+          "cityName": "Rath",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793291846492.webp",
+          "avgRating": 4.3,
+          "totalRatings": 79,
+          "timeToDeliver": "36-40 mins",
+          "openTime": null,
+          "closeTime": "20:30",
+          "open": true,
+          "superMarket": false,
+          "slug": "rath-pratha-fastfood",
+          "url": "https://foodzoid.in/v/rath-pratha-fastfood"
+        },
+        {
           "name": "Maa Gauri Resort ",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793272019687.webp",
@@ -63,18 +77,18 @@
           "url": "https://foodzoid.in/v/rath-maa-gauri-resort"
         },
         {
-          "name": "Pratha FastFood",
+          "name": "Samrat Kabab",
           "cityName": "Rath",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793291846492.webp",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790794740897.webp",
           "avgRating": 4.2,
-          "totalRatings": 78,
-          "timeToDeliver": "36-40 mins",
-          "openTime": null,
-          "closeTime": "20:30",
+          "totalRatings": 35,
+          "timeToDeliver": "31-36 mins",
+          "openTime": "11:30",
+          "closeTime": "23:00",
           "open": true,
           "superMarket": false,
-          "slug": "rath-pratha-fastfood",
-          "url": "https://foodzoid.in/v/rath-pratha-fastfood"
+          "slug": "rath-samrat-kabab",
+          "url": "https://foodzoid.in/v/rath-samrat-kabab"
         },
         {
           "name": "Chhotu Kabab Paratha And Veg Corner",
@@ -105,20 +119,6 @@
           "url": "https://foodzoid.in/v/rath-arvind-book-depot"
         },
         {
-          "name": "Samrat Kabab",
-          "cityName": "Rath",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790794740897.webp",
-          "avgRating": 4.1,
-          "totalRatings": 34,
-          "timeToDeliver": "31-36 mins",
-          "openTime": "11:30",
-          "closeTime": "23:00",
-          "open": true,
-          "superMarket": false,
-          "slug": "rath-samrat-kabab",
-          "url": "https://foodzoid.in/v/rath-samrat-kabab"
-        },
-        {
           "name": "GAURI FAST FOOD",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790793963871.webp",
@@ -147,26 +147,12 @@
           "url": "https://foodzoid.in/v/rath-south-indian"
         },
         {
-          "name": "Bikaner Misthan Bhandar",
-          "cityName": "Rath",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793288448843.webp",
-          "avgRating": 4,
-          "totalRatings": 11,
-          "timeToDeliver": "31-34 mins",
-          "openTime": "10:00",
-          "closeTime": null,
-          "open": true,
-          "superMarket": false,
-          "slug": "rath-bikaner-misthan-bhandar",
-          "url": "https://foodzoid.in/v/rath-bikaner-misthan-bhandar"
-        },
-        {
           "name": "Crown Bakers ",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793291264136.webp",
           "avgRating": 3.9,
           "totalRatings": 88,
-          "timeToDeliver": "33-36 mins",
+          "timeToDeliver": "32-35 mins",
           "openTime": null,
           "closeTime": "22:00",
           "open": true,
@@ -179,8 +165,8 @@
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793271443375.webp",
           "avgRating": 3.8,
-          "totalRatings": 77,
-          "timeToDeliver": "34-39 mins",
+          "totalRatings": 78,
+          "timeToDeliver": "36-40 mins",
           "openTime": null,
           "closeTime": "23:00",
           "open": true,
@@ -203,12 +189,26 @@
           "url": "https://foodzoid.in/v/rath-caffe-by-crown-bakers"
         },
         {
+          "name": "Bikaner Misthan Bhandar",
+          "cityName": "Rath",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793288448843.webp",
+          "avgRating": 3.8,
+          "totalRatings": 12,
+          "timeToDeliver": "33-35 mins",
+          "openTime": "10:00",
+          "closeTime": null,
+          "open": true,
+          "superMarket": false,
+          "slug": "rath-bikaner-misthan-bhandar",
+          "url": "https://foodzoid.in/v/rath-bikaner-misthan-bhandar"
+        },
+        {
           "name": "Lavya Fastfood",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790793250016.webp",
           "avgRating": 3.8,
           "totalRatings": 6,
-          "timeToDeliver": "30-33 mins",
+          "timeToDeliver": "31-33 mins",
           "openTime": null,
           "closeTime": "22:00",
           "open": true,
@@ -231,12 +231,26 @@
           "url": "https://foodzoid.in/v/rath-1rs-samose-wali-dukan"
         },
         {
+          "name": "Krishna Fast Food",
+          "cityName": "Rath",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790793764515.webp",
+          "avgRating": 3.7,
+          "totalRatings": 13,
+          "timeToDeliver": "29-34 mins",
+          "openTime": null,
+          "closeTime": "22:00",
+          "open": true,
+          "superMarket": false,
+          "slug": "rath-krishna-fast-food",
+          "url": "https://foodzoid.in/v/rath-krishna-fast-food"
+        },
+        {
           "name": "Dauji Bhojnalaya ",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793291444645.webp",
           "avgRating": 3.5,
           "totalRatings": 70,
-          "timeToDeliver": "31-33 mins",
+          "timeToDeliver": "29-34 mins",
           "openTime": "10:00",
           "closeTime": "23:00",
           "open": true,
@@ -264,7 +278,7 @@
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790794132238.webp",
           "avgRating": 3.2,
           "totalRatings": 48,
-          "timeToDeliver": "39-42 mins",
+          "timeToDeliver": "37-43 mins",
           "openTime": null,
           "closeTime": "22:00",
           "open": true,
@@ -285,20 +299,6 @@
           "superMarket": false,
           "slug": "rath-food-hub-cafe",
           "url": "https://foodzoid.in/v/rath-food-hub-cafe"
-        },
-        {
-          "name": "Daily Essentials",
-          "cityName": "Rath",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793290233793.webp",
-          "avgRating": 0,
-          "totalRatings": 0,
-          "timeToDeliver": "37-39 mins",
-          "openTime": "10:00",
-          "closeTime": "21:00",
-          "open": true,
-          "superMarket": true,
-          "slug": "rath-daily-essentials",
-          "url": "https://foodzoid.in/v/rath-daily-essentials"
         },
         {
           "name": "The Spices Mart & Food (Munsi Panna)",
@@ -332,9 +332,9 @@
           "name": "Lucknowi Darwar",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793293791673.webp",
-          "avgRating": 4.3,
-          "totalRatings": 3,
-          "timeToDeliver": "24-27 mins",
+          "avgRating": 4.5,
+          "totalRatings": 4,
+          "timeToDeliver": "22-28 mins",
           "openTime": null,
           "closeTime": null,
           "open": false,
@@ -355,20 +355,6 @@
           "superMarket": false,
           "slug": "rath-pizza-hub",
           "url": "https://foodzoid.in/v/rath-pizza-hub"
-        },
-        {
-          "name": "Krishna Fast Food",
-          "cityName": "Rath",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790793764515.webp",
-          "avgRating": 3.7,
-          "totalRatings": 13,
-          "timeToDeliver": "29-34 mins",
-          "openTime": null,
-          "closeTime": "22:00",
-          "open": false,
-          "superMarket": false,
-          "slug": "rath-krishna-fast-food",
-          "url": "https://foodzoid.in/v/rath-krishna-fast-food"
         },
         {
           "name": "Sabka Resort",
@@ -427,6 +413,20 @@
           "url": "https://foodzoid.in/v/rath-chotiwala-dhaba"
         },
         {
+          "name": "Daily Essentials",
+          "cityName": "Rath",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1793290233793.webp",
+          "avgRating": 0,
+          "totalRatings": 0,
+          "timeToDeliver": "37-39 mins",
+          "openTime": "10:00",
+          "closeTime": "21:00",
+          "open": false,
+          "superMarket": true,
+          "slug": "rath-daily-essentials",
+          "url": "https://foodzoid.in/v/rath-daily-essentials"
+        },
+        {
           "name": "Gift Centre",
           "cityName": "Rath",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1780539385315.webp",
@@ -453,7 +453,7 @@
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790792285534.webp",
           "avgRating": 5,
           "totalRatings": 3,
-          "timeToDeliver": "27-32 mins",
+          "timeToDeliver": "29-31 mins",
           "openTime": "14:00",
           "closeTime": "22:00",
           "open": true,
@@ -467,7 +467,7 @@
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790793022978.webp",
           "avgRating": 5,
           "totalRatings": 3,
-          "timeToDeliver": "26-29 mins",
+          "timeToDeliver": "27-29 mins",
           "openTime": "10:00",
           "closeTime": "22:00",
           "open": true,
@@ -488,20 +488,6 @@
           "superMarket": false,
           "slug": "mahoba-lab-e-zayqa",
           "url": "https://foodzoid.in/v/mahoba-lab-e-zayqa"
-        },
-        {
-          "name": "Momo Darbar",
-          "cityName": "Mahoba",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790792577170.webp",
-          "avgRating": 4.6,
-          "totalRatings": 7,
-          "timeToDeliver": "23-29 mins",
-          "openTime": "16:00",
-          "closeTime": "22:00",
-          "open": true,
-          "superMarket": false,
-          "slug": "mahoba-momo-darbar",
-          "url": "https://foodzoid.in/v/mahoba-momo-darbar"
         },
         {
           "name": "Agrasen Bhojnalaya",
@@ -616,6 +602,20 @@
           "url": "https://foodzoid.in/v/mahoba-peetambra-fastfood"
         },
         {
+          "name": "OP Omelettes",
+          "cityName": "Mahoba",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790792430498.webp",
+          "avgRating": 0,
+          "totalRatings": 0,
+          "timeToDeliver": "23-27 mins",
+          "openTime": null,
+          "closeTime": null,
+          "open": true,
+          "superMarket": false,
+          "slug": "mahoba-op-omelettes",
+          "url": "https://foodzoid.in/v/mahoba-op-omelettes"
+        },
+        {
           "name": "Sahu Momo Cafe",
           "cityName": "Mahoba",
           "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790791473458.webp",
@@ -628,6 +628,20 @@
           "superMarket": false,
           "slug": "mahoba-sahu-momo-cafe",
           "url": "https://foodzoid.in/v/mahoba-sahu-momo-cafe"
+        },
+        {
+          "name": "Momo Darbar",
+          "cityName": "Mahoba",
+          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790792577170.webp",
+          "avgRating": 4.6,
+          "totalRatings": 7,
+          "timeToDeliver": "23-29 mins",
+          "openTime": "16:00",
+          "closeTime": "22:00",
+          "open": false,
+          "superMarket": false,
+          "slug": "mahoba-momo-darbar",
+          "url": "https://foodzoid.in/v/mahoba-momo-darbar"
         },
         {
           "name": "HOTEL HUNDRED PALMS",
@@ -670,20 +684,6 @@
           "superMarket": false,
           "slug": "mahoba-annapurna-tiffin-service",
           "url": "https://foodzoid.in/v/mahoba-annapurna-tiffin-service"
-        },
-        {
-          "name": "OP Omelettes",
-          "cityName": "Mahoba",
-          "logoUrl": "https://foodzoid.s3.eu-north-1.amazonaws.com/image-1790792430498.webp",
-          "avgRating": 0,
-          "totalRatings": 0,
-          "timeToDeliver": "23-27 mins",
-          "openTime": null,
-          "closeTime": null,
-          "open": false,
-          "superMarket": false,
-          "slug": "mahoba-op-omelettes",
-          "url": "https://foodzoid.in/v/mahoba-op-omelettes"
         },
         {
           "name": "sakshi",
